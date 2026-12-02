@@ -2,6 +2,8 @@
 
 ![Day 1 Challenge](../../img/day1/main.jpg)
 
+The photo had quite a lot of information so I decided to give myself an extra challenge and not use reverse image search for this challenge.
+
 First thing I see is Spanish language, sign with crossed-out "E" and cheap buildings, which suggests that we are in Latin America. It's easy to notice the plate on the red car on the right. The plate is easily identifiable as Peru, and after verifying it on [worldlicenseplates.com](http://www.worldlicenseplates.com/world/SA_PERU.html), I am sure the photo was taken in Peru.
 
 <div align="center">
@@ -63,4 +65,4 @@ After going just a bit north up the road, I found [the location](https://maps.ap
 
 ---
 
-Coordinates of the found square on Bellingcat map: `-13.5152, -71.9693`
+Coordinates of the found square on the Bellingcat map: `-13.5152, -71.9693`
