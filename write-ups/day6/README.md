@@ -13,7 +13,7 @@ We see some images from the same exact spot. After checking the [Facebook post](
 After plugging the name in Google Maps what's left is to check the beachline for possible viewspots.
 
 <div align="center">
-  <img src="../../img/day6/google_maps.png" width="500" alt="Google Lens search">
+  <img src="../../img/day6/google_maps.png" width="700" alt="Google Maps screenshot">
 </div>
 
 After just a few minutes of searching I find [this](https://maps.app.goo.gl/qJ38ueosaGUPaGs29) Google StreetView location which is indeed the correct place.
