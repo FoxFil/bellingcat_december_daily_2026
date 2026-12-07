@@ -1,6 +1,8 @@
 ## 🇲🇾 Day 6
 
-![Day 6 Challenge](../../img/day6/main.jpeg)
+<div align="center">
+  <img src="../../img/day6/main.jpeg" width="450" alt="Day 6 Challenge">
+</div>
 
 First thing I did is plugging the picture into Google Lens:
 

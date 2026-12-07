@@ -1,6 +1,8 @@
 ## 🇸🇪 Day 5
 
-![Day 5 Challenge](../../img/day5/main.jpg)
+<div align="center">
+  <img src="../../img/day5/main.jpg" width="450" alt="Day 5 Challenge">
+</div>
 
 On the challenge picture we can see a rollecroaster and a little green colorful house below it. First thing I think about is some kind of amusement park. Plugging the image into Google Lens we instantly see many photos of the attraction.
 
