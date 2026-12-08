@@ -1,4 +1,4 @@
-## Day 8
+## 🇨🇿 Day 8
 
 <div align="center">
   <img src="../../img/day8/main.jpeg" width="500" alt="Day 7 Challenge">
