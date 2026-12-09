@@ -1,7 +1,7 @@
 ## 🇨🇿 Day 8
 
 <div align="center">
-  <img src="../../img/day8/main.jpeg" width="500" alt="Day 7 Challenge">
+  <img src="../../img/day8/main.jpeg" width="500" alt="Day 8 Challenge">
 </div>
 
 First, we see that we are on the train station, probably somewhere in Europe. We can see that the bike's equipment brand is "Terra Nova Equipment", however I believe that this is a false lead and we should not investigate it, because the bike clearly belongs to some traveller.
