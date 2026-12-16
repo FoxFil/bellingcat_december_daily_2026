@@ -17,3 +17,4 @@ This repository contains my write-ups for **The December Daily**, Bellingcat’s
 - [Day 13](write-ups/day13/README.md)
 - [Day 14](write-ups/day14/README.md)
 - [Day 15](write-ups/day15/README.md)
+- [Day 16](write-ups/day16/README.md)
